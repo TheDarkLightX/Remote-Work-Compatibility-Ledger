@@ -11,6 +11,14 @@
 
 This project remains the active goal until its definition of done is met. A new week does not replace it.
 
+## Weekly checkpoint — 2026-11-30
+
+**Decision: carry EVAL-001 forward, without penalty or replacement.** Live PR #2 remains open, draft, unmerged and mergeable at inspected head `992fac102ac1b7c6ef28bf15f30574882b334be9`. All 37 gold records still have pending review status and no reviewer; the canonical human review has zero checked boxes, the oral defense remains unstarted, and the receipt is draft with null score and commit binding, no candidate-attested replay. The packet's eval and response blob hashes still match the declared provenance. No graduation or score is claimed.
+
+**Reduce the initiation cost, not the acceptance standard.** Start with just one written assessment: [case cu-006 in the existing packet](https://github.com/TheDarkLightX/Remote-Work-Compatibility-Ledger/blob/codex/eval-001-regression-sentinel/submissions/EVAL-001/dana-v1/BLIND_REVIEW_PACKET.md#1-cu-006--calibrated-uncertainty). A candidate-owned note can be plain text: criterion adequacy and reason; separate verdict and reason for each displayed response; possible operational impact. If prior exposure to answers occurred, disclose it rather than claim a strictly blind review; do not consult the key or grader during the new first pass. Codex can transcribe the candidate's words and handle later comparisons, bindings and tests, not author the judgment. Follow with cu-007, eight further substantive reviews, the remaining 27 gold records, release recommendation and claim boundary, unaided defense, clean-checkout replay and rubric assessment.
+
+**Portfolio rationale:** `capabilities.json` still records AI evaluation as `benchmark_track_started`, versus strong existing evidence in formal verification and AI workflow engineering. Closing this distinct gap remains the priority. The November 23 market checkpoint remains the most recent market evidence used here; a new project-selection scan is deferred until actual graduation. Benchmark and rubric remain fit for purpose (80+/100 and no critical failure); no new implementation, rubric changes, or human review claims are warranted.
+
 ## Weekly checkpoint — 2026-11-23
 
 **Decision: EVAL-001 carries forward unchanged and without penalty.** Rechecked [draft PR #2](https://github.com/TheDarkLightX/Remote-Work-Compatibility-Ledger/pull/2) live: still open, unmerged, **draft**, mergeable/clean at head `5ac863a3d5e9bae487048b1ac5fd527df8ff8e89` (latest PR update November 16). All **37/37** provisional gold records still say `PENDING HUMAN REVIEW`, none names a human reviewer; `human-review.md` still has **0 checked boxes**, `oral-defense.md` remains **NOT STARTED / PENDING**, and `receipt.json` remains `draft` with a null score and no candidate replay attestation. The machine-built system does not satisfy the human gates; no completion or score is claimed.
