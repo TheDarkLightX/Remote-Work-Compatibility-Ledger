@@ -11,6 +11,14 @@
 
 This project remains the active goal until its definition of done is met. A new week does not replace it.
 
+## Weekly checkpoint — 2026-12-07
+
+**Decision: continue EVAL-001 without penalty.** At inspected PR #2 head `f0222919c5e05636fba2fc156fd93c7c829712c0`, the PR is open, draft, unmerged and mergeable. All 37 gold records remain pending, none has a reviewer or review timestamp, the human-review worksheet has zero checked boxes, oral defense is not started, and the draft receipt has null score and commit binding and no candidate replay attestation. The packet source blobs still match (`f42fc1c0a6cb857f1d800d80aab413f4da7028f2` and `fcec06e13955173ee8ff749ab2448063cc20a57c`).
+
+**Remove navigation and setup cost:** reproduce the existing `cu-006` prompt, criterion and paired responses directly in the training brief, without revealing automated verdicts or identity key. One candidate-owned written assessment can be returned in plain English; preserve it verbatim, disclose any earlier exposure, and only then compare with the evaluator. Next complete cu-007 and the remaining eight substantive cases, all 37 gold reviews, an independently explained evaluator limitation, bounded release decision, unaided defense, clean-checkout replay, and final rubric. No new code is needed unless review reveals a consequential defect.
+
+The capability index still lists AI evaluation as benchmark_track_started while formal verification and AI workflow engineering have strong existing evidence. The benchmark and rubric already specify the requisite human evidence and 80+/100 without critical failures; leave both unchanged. New market selection is deferred until actual graduation. This checkpoint is documentation only, not a human judgment, score, or completion claim.
+
 ## Weekly checkpoint — 2026-11-30
 
 **Decision: carry EVAL-001 forward, without penalty or replacement.** Live PR #2 remains open, draft, unmerged and mergeable at inspected head `992fac102ac1b7c6ef28bf15f30574882b334be9`. All 37 gold records still have pending review status and no reviewer; the canonical human review has zero checked boxes, the oral defense remains unstarted, and the receipt is draft with null score and commit binding, no candidate-attested replay. The packet's eval and response blob hashes still match the declared provenance. No graduation or score is claimed.
