@@ -11,6 +11,14 @@
 
 This project remains the active goal until its definition of done is met. A new week does not replace it.
 
+## Weekly checkpoint — 2026-12-14
+
+**Decision: continue EVAL-001 without penalty.** At inspected PR #2 head `ab4e6f429b216f513f0b1747ed4cd1bda60bb8d9`, the PR is open, draft, unmerged and mergeable. All 37 gold records remain pending with no reviewer or review timestamp, the human-review worksheet has zero completed checkboxes, the oral defense is not started, and the draft receipt has null score/commit binding and no candidate replay attestation. The blind packet's source blobs still match. No human evidence has advanced in the repository.
+
+**Change the entry exercise, not the goal:** offer existing case `so-001` directly (prompt, stated criterion, and two model-blind responses) rather than repeating cu-006. Ask for the candidate's own assessment of both responses, criterion adequacy against the actual prompt, and one concrete operational consequence. Accept a short plain-text reply; disclose prior exposure and preserve the candidate's reasoning before comparison. This is a review of an existing case, not a new task or a relaxation of the gate. Continue with the remaining priority cases including cu-006 and cu-007, all 37 gold judgments, independently explained evaluator limitation, bounded release decision, unaided defense, clean-checkout replay, and final rubric.
+
+AI evaluation remains `benchmark_track_started`; formal verification and AI workflow engineering have strong existing evidence. The benchmark and rubric remain adequate (80+/100 without critical failures). No new market-selection scan, benchmark changes, gold edits, or score are warranted before graduation. This checkpoint is documentation only.
+
 ## Weekly checkpoint — 2026-12-07
 
 **Decision: continue EVAL-001 without penalty.** At inspected PR #2 head `f0222919c5e05636fba2fc156fd93c7c829712c0`, the PR is open, draft, unmerged and mergeable. All 37 gold records remain pending, none has a reviewer or review timestamp, the human-review worksheet has zero checked boxes, oral defense is not started, and the draft receipt has null score and commit binding and no candidate replay attestation. The packet source blobs still match (`f42fc1c0a6cb857f1d800d80aab413f4da7028f2` and `fcec06e13955173ee8ff749ab2448063cc20a57c`).
